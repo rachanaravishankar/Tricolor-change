@@ -1,0 +1,46 @@
+body{
+  background-color: cornflowerblue;
+}
+#parent{
+  display:flex;
+  width:100vw;
+  height:100vh;
+  justify-content: space-between;
+  align-items: center;
+  justify-content: space-around;
+}
+#orange{
+  background-color:rgb(255, 151, 39);
+  height:100px;
+  width:100px;
+  color:black;
+  border:2px dotted black;
+  animation:mymove1 2s infinite;
+}
+@keyframes mymove1{
+  50% {transform: rotate(360deg);}
+}
+
+#white{
+  background-color:white;
+  height:100px;
+  width:100px;
+  color:black;
+  border:2px dotted black;
+  animation:mymove2 2s infinite;
+}
+@keyframes mymove2{
+  50% {transform: rotate(360deg);}
+}
+#green{
+  background-color:green;
+  height:100px;
+  width:100px;
+  color:black;
+  border:2px dotted black;
+  animation:mymove3 2s infinite;
+}
+@keyframes mymove3{
+  50% {transform: rotate(360deg);}
+}
+
